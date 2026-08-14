@@ -1,0 +1,6 @@
+{
+  "demo_mode": false,
+  "default_recovery_dir": "",
+  "adb_path": "adb",
+  "splitter_sizes": [280, 700, 340]
+}
